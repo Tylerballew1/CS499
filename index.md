@@ -1,5 +1,6 @@
 ---
 layout: default
+title: Tyler Ballew | Computer Science ePortfolio
 ---
 
 ## Professional Self-Assessment
