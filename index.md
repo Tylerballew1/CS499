@@ -97,5 +97,8 @@ One of the biggest challenges I faced was that the original database was hosted 
 
 I met the planned objectives for this enhancement by demonstrating my ability to use appropriate database tools and practices while developing a stronger security mindset. This project helped me better understand the importance of validating information before interacting with a database and handling errors in a way that does not confuse a database failure with an empty search result. I also learned how important it is to make an application adaptable to different environments rather than relying on hardcoded connection settings. Although the test environment does not require authentication, I recognize that a production database would need appropriate access controls. At this point, I do not anticipate making major changes to my outcome-coverage plan, but I will continue to incorporate instructor feedback as I finalize my ePortfolio.
 
+---
+
+Last Edited: 12/9/2026
 
 ---
